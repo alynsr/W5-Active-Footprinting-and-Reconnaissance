@@ -1,8 +1,11 @@
 # 🛡️ Lab 4 — Active Footprinting & Reconnaissance
 
-**Name:** [Your Name]
-**Class:** [Your Class/Group]
+**Name:** NUR ALYA INSYIRAH BINTI KAMARULZAMAN
+
+**Class:** L01-B03
+
 **Course:** IKB21403 Vulnerability Analysis
+
 **Submission Date:** 6 December 2026
 
 ---
@@ -178,26 +181,6 @@ Chained together, these findings tell a coherent story: the `robots.txt` and `se
 - Testing was limited to passive/non-intrusive reconnaissance techniques (scanning, header inspection, public file/endpoint checks); no automated directory brute-forcing tool (e.g. gobuster, dirb) was run due to time constraints, though manual checks of likely paths were sufficient to surface high-value findings.
 - No actual exploitation of discovered files (e.g. attempting to open `incident-support.kdbx`) was performed, as this falls outside the scope of a footprinting exercise.
 
----
-
-## 📁 Repository Structure
-
-```
-.
-├── README.md
-└── evidence/
-    ├── 00-download-via-cmd.png
-    ├── 01-ping.png
-    ├── 02-server-startup.png
-    ├── 03-target-running.png
-    ├── 04-nmap-version.png
-    ├── 05-portscan.png
-    ├── 06-service-version.png
-    ├── 07-headers.png
-    ├── 08-ftp-directory-listing.png
-    ├── 09-robots-txt.png
-    └── 10-security-txt.png
-```
 
 ---
 
